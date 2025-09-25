@@ -235,8 +235,5 @@ def end_day():
     conn.close()
     return f"<p>Day ended. Total income: ${total_income:.2f}</p><p><a href='/'>Back to Dashboard</a></p>"
 
-
 if __name__ == "__main__":
-    port = int(os.environ.get("PORT", 5000))  # Use Render's assigned port, default to 5000 locally
-    app.run(host="localhost", port=port)
-
+    app.run(debug=True)
